@@ -1,0 +1,4 @@
+FROM bevfusion-rtx5090:numba
+
+RUN python3 -m pip install --no-cache-dir \
+    torchpack==0.3.1

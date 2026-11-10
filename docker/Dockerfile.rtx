@@ -1,0 +1,19 @@
+
+# BEVFusion - RTX 5090 + nuScenes
+# Current Docker image: bevfusion-rtx5090:nuscenes
+
+# Existing BEVFusion image with CUDA, PyTorch,
+# MMCV, MMDetection3D and compiled CUDA extensions
+FROM bevfusion-rtx5090:torchpack
+
+# Install nuScenes development kit
+RUN python3 -m pip install --no-cache-dir \
+    "nuscenes-devkit==1.2.0"
+
+# Verify nuScenes installation
+RUN python3 -c "from nuscenes.nuscenes import NuScenes; print('nuScenes devkit import PASSED')"
+
+# Jupyter environment for interactive BEVFusion experiments
+RUN python3 -m pip install --no-cache-dir \
+    "jupyterlab==4.2.5" \
+    "ipykernel==6.29.5"
