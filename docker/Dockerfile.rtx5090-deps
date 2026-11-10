@@ -1,0 +1,6 @@
+FROM bevfusion-rtx5090:base
+
+RUN python3 -m pip install --no-cache-dir \
+    PyYAML \
+    einops \
+    opencv-python-headless

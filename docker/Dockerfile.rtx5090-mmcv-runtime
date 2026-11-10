@@ -1,0 +1,7 @@
+FROM bevfusion-rtx5090:mmcv-full-build
+
+RUN python3 -m pip install --no-cache-dir \
+    addict==2.4.0 \
+    yapf==0.40.1 \
+    packaging \
+    importlib-metadata

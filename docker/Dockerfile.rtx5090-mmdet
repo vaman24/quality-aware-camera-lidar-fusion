@@ -1,0 +1,5 @@
+FROM bevfusion-rtx5090:mmcv-runtime
+
+RUN python3 -m pip install --no-cache-dir \
+    --no-build-isolation \
+    mmdet==2.20.0

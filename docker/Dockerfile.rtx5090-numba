@@ -1,0 +1,4 @@
+FROM bevfusion-rtx5090:mmdet
+
+RUN python3 -m pip install --no-cache-dir \
+    numba==0.61.2
