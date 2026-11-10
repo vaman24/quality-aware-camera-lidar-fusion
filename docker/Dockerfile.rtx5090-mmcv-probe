@@ -1,0 +1,12 @@
+FROM bevfusion-rtx5090:deps
+
+RUN python3 -m pip install --no-cache-dir --no-deps \
+    mmcv==1.4.0 \
+    addict==2.4.0 \
+    yapf==0.40.1
+
+RUN python3 -m pip install --no-cache-dir importlib-metadata
+
+RUN python3 -m pip install --no-cache-dir yapf==0.40.1
+
+RUN python3 -m pip install --no-cache-dir packaging
