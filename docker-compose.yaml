@@ -18,6 +18,7 @@ services:
 
     environment:
       PYTHONPATH: /opt/mmcv:/workspace/bevfusion
+      JUPYTER_TOKEN: ${JUPYTER_TOKEN}
 
     # Access Jupyter from VS Code
     ports:
